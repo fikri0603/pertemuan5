@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Post5</string>
+    <string name="add_post">Add Post</string>
+    <string name="more_options">More Options</string>
+    <string name="post_image">Post Image</string>
+    <string name="preview_image">Preview Image</string>
+    <string name="add_new_post">Tambah Post Baru</string>
+    <string name="create_new_post">Buat Post Baru</string>
+    <string name="username">Username</string>
+    <string name="write_caption">Tulis caption…</string>
+    <string name="add_image">📷 Tambah Gambar</string>
+    <string name="save">Simpan</string>
+    <string name="edit_post">Edit Post</string>
+    <string name="delete_post">Hapus Post</string>
+    <string name="delete_confirmation">Apakah Anda yakin ingin menghapus post ini?</string>
+    <string name="delete">Hapus</string>
+    <string name="cancel">Batal</string>
+    <string name="post_deleted">Post dihapus</string>
+    <string name="post_updated">Post diperbarui</string>
+    <string name="post_created">Post berhasil dibuat</string>
+    <string name="fill_all_fields">Isi semua kolom!</string>
+    <string name="select_image_first">Pilih gambar terlebih dahulu!</string>
+    <string name="permission_denied">Permission ditolak</string>
+</resources>
